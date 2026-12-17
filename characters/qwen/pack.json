@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "id": "qwen",
+  "order": 104,
+  "accent": "#4D57A8",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.125,
+      "offsetY": 6
+    },
+    "collarTop": 0.30092592592592593,
+    "lashBend": true,
+    "eyeGaze": {
+      "irisX": 6.4,
+      "irisUpY": 2.8,
+      "irisDownY": 3.9,
+      "pupilX": 6.4,
+      "pupilUpY": 2.8,
+      "pupilDownY": 3.9,
+      "highlightMainX": 6.8,
+      "highlightMainY": 3.4,
+      "highlightSubX": 6.2,
+      "highlightSubY": 3.1
+    }
+  },
+  "license": "Non-commercial · See LICENSE.md",
+  "expressions": [
+    {
+      "id": "signature",
+      "name": "Subtle",
+      "nameZh": "浅笑",
+      "description": "收住笑意，眉眼放松。",
+      "accent": "#4D57A8",
+      "params": {
+        "ParamEyeLOpen": 0.91,
+        "ParamEyeROpen": 0.91,
+        "ParamBrowLAngle": 0.08,
+        "ParamBrowRAngle": 0.08,
+        "ParamBrowLY": -0.07,
+        "ParamBrowRY": -0.07,
+        "ParamMouthForm": 0.22,
+        "ParamCheek": 0.24,
+        "ParamMouthOpenY": 0.06,
+        "ParamEyeStarry": 0
+      }
+    },
+    {
+      "id": "listen",
+      "name": "Eyes closed",
+      "nameZh": "保持闭眼",
+      "accent": "#4D57A8",
+      "description": "闭目静听，可检查侧脸和低头时的眼线。",
+      "params": {
+        "ParamEyeLOpen": 0,
+        "ParamEyeROpen": 0,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamBrowLY": -0.07,
+        "ParamBrowRY": -0.07,
+        "ParamMouthForm": 0.02,
+        "ParamCheek": 0.12
+      }
+    }
+  ],
+  "i18n": {
+    "zh-CN": {
+      "name": "Qwen 娘",
+      "studioTitle": "Qwen 娘 Studio",
+      "tagline": "书香千金",
+      "featureHint": "长辫、流苏与宽袖",
+      "keywords": "Qwen Qwen 娘 书香千金 长辫、流苏与宽袖"
+    },
+    "zh-TW": {
+      "name": "Qwen 娘",
+      "studioTitle": "Qwen 娘 Studio",
+      "tagline": "書香千金",
+      "featureHint": "長辮、流蘇與寬袖",
+      "keywords": "Qwen Qwen 娘 書香千金 長辮、流蘇與寬袖"
+    },
+    "en": {
+      "name": "Qwen",
+      "studioTitle": "Qwen Studio",
+      "tagline": "Literary heiress",
+      "featureHint": "braid, tassels and sleeves",
+      "keywords": "Qwen Qwen Literary heiress braid, tassels and sleeves"
+    },
+    "ja": {
+      "name": "Qwen ちゃん",
+      "studioTitle": "Qwen ちゃん Studio",
+      "tagline": "文学令嬢",
+      "featureHint": "三つ編みと房飾り、広袖",
+      "keywords": "Qwen Qwen ちゃん 文学令嬢 三つ編みと房飾り、広袖"
+    },
+    "ko": {
+      "name": "Qwen",
+      "studioTitle": "Qwen Studio",
+      "tagline": "문학 소녀",
+      "featureHint": "땋은 머리와 술 장식, 넓은 소매",
+      "keywords": "Qwen Qwen 문학 소녀 땋은 머리와 술 장식, 넓은 소매"
+    }
+  }
+}

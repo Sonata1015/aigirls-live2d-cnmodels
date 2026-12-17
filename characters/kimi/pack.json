@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "id": "kimi",
+  "order": 102,
+  "accent": "#5966AE",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.125,
+      "offsetY": 6
+    },
+    "collarTop": 0.30324074074074076,
+    "lashBend": true,
+    "eyeGaze": {
+      "irisX": 6.4,
+      "irisUpY": 2.8,
+      "irisDownY": 3.9,
+      "pupilX": 6.4,
+      "pupilUpY": 2.8,
+      "pupilDownY": 3.9,
+      "highlightMainX": 6.8,
+      "highlightMainY": 3.4,
+      "highlightSubX": 6.2,
+      "highlightSubY": 3.1
+    }
+  },
+  "license": "Non-commercial · See LICENSE.md",
+  "expressions": [
+    {
+      "id": "signature",
+      "name": "Curious",
+      "nameZh": "好奇",
+      "description": "稍抬眉梢，眼神明亮。",
+      "accent": "#5966AE",
+      "params": {
+        "ParamEyeLOpen": 1.04,
+        "ParamEyeROpen": 1.04,
+        "ParamBrowLAngle": 0.09,
+        "ParamBrowRAngle": 0.09,
+        "ParamBrowLY": 0.2,
+        "ParamBrowRY": 0.2,
+        "ParamMouthForm": 0.28,
+        "ParamCheek": 0.16,
+        "ParamMouthOpenY": 0.14,
+        "ParamEyeStarry": 0.46
+      }
+    },
+    {
+      "id": "listen",
+      "name": "Eyes closed",
+      "nameZh": "保持闭眼",
+      "accent": "#5966AE",
+      "description": "闭目静听，可检查侧脸和低头时的眼线。",
+      "params": {
+        "ParamEyeLOpen": 0,
+        "ParamEyeROpen": 0,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamBrowLY": -0.07,
+        "ParamBrowRY": -0.07,
+        "ParamMouthForm": 0.02,
+        "ParamCheek": 0.12
+      }
+    }
+  ],
+  "i18n": {
+    "zh-CN": {
+      "name": "Kimi 娘",
+      "studioTitle": "Kimi 娘 Studio",
+      "tagline": "月光女仆",
+      "featureHint": "月牙发饰、银发与星空斗篷",
+      "keywords": "Kimi Kimi 娘 月光女仆 月牙发饰、银发与星空斗篷"
+    },
+    "zh-TW": {
+      "name": "Kimi 娘",
+      "studioTitle": "Kimi 娘 Studio",
+      "tagline": "月光女僕",
+      "featureHint": "月牙髮飾、銀髮與星空斗篷",
+      "keywords": "Kimi Kimi 娘 月光女僕 月牙髮飾、銀髮與星空斗篷"
+    },
+    "en": {
+      "name": "Kimi",
+      "studioTitle": "Kimi Studio",
+      "tagline": "Moonlight maid",
+      "featureHint": "crescent, silver hair and cape",
+      "keywords": "Kimi Kimi Moonlight maid crescent, silver hair and cape"
+    },
+    "ja": {
+      "name": "Kimi ちゃん",
+      "studioTitle": "Kimi ちゃん Studio",
+      "tagline": "月光のメイド",
+      "featureHint": "月飾りと銀髪、マント",
+      "keywords": "Kimi Kimi ちゃん 月光のメイド 月飾りと銀髪、マント"
+    },
+    "ko": {
+      "name": "Kimi",
+      "studioTitle": "Kimi Studio",
+      "tagline": "달빛 메이드",
+      "featureHint": "초승달 장식과 은발, 망토",
+      "keywords": "Kimi Kimi 달빛 메이드 초승달 장식과 은발, 망토"
+    }
+  }
+}

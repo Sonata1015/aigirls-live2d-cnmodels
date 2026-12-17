@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "id": "glm",
+  "order": 101,
+  "accent": "#505879",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.105,
+      "offsetY": 6
+    },
+    "collarTop": 0.30497685185185186,
+    "lashBend": true,
+    "eyeGaze": {
+      "irisX": 6.4,
+      "irisUpY": 2.8,
+      "irisDownY": 3.9,
+      "pupilX": 6.4,
+      "pupilUpY": 2.8,
+      "pupilDownY": 3.9,
+      "highlightMainX": 6.8,
+      "highlightMainY": 3.4,
+      "highlightSubX": 6.2,
+      "highlightSubY": 3.1
+    }
+  },
+  "license": "Non-commercial · See LICENSE.md",
+  "expressions": [
+    {
+      "id": "signature",
+      "name": "Drowsy",
+      "nameZh": "慵懒",
+      "description": "安静地半垂眼帘，放松眉毛。",
+      "accent": "#505879",
+      "params": {
+        "ParamEyeLOpen": 0.69,
+        "ParamEyeROpen": 0.69,
+        "ParamBrowLAngle": -0.04,
+        "ParamBrowRAngle": -0.04,
+        "ParamBrowLY": -0.13,
+        "ParamBrowRY": -0.13,
+        "ParamMouthForm": 0.04,
+        "ParamCheek": 0.18,
+        "ParamMouthOpenY": 0.04,
+        "ParamEyeStarry": 0
+      }
+    },
+    {
+      "id": "listen",
+      "name": "Eyes closed",
+      "nameZh": "保持闭眼",
+      "accent": "#505879",
+      "description": "闭目静听，可检查侧脸和低头时的眼线。",
+      "params": {
+        "ParamEyeLOpen": 0,
+        "ParamEyeROpen": 0,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamBrowLY": -0.07,
+        "ParamBrowRY": -0.07,
+        "ParamMouthForm": 0.02,
+        "ParamCheek": 0.12
+      }
+    }
+  ],
+  "i18n": {
+    "zh-CN": {
+      "name": "GLM 娘",
+      "studioTitle": "GLM 娘 Studio",
+      "tagline": "银铃狼娘",
+      "featureHint": "银铃、兽耳与蓬松的尾巴",
+      "keywords": "GLM GLM 娘 银铃狼娘 银铃、兽耳与蓬松的尾巴"
+    },
+    "zh-TW": {
+      "name": "GLM 娘",
+      "studioTitle": "GLM 娘 Studio",
+      "tagline": "銀鈴狼娘",
+      "featureHint": "銀鈴、獸耳與蓬鬆的尾巴",
+      "keywords": "GLM GLM 娘 銀鈴狼娘 銀鈴、獸耳與蓬鬆的尾巴"
+    },
+    "en": {
+      "name": "GLM",
+      "studioTitle": "GLM Studio",
+      "tagline": "Silver-bell wolf",
+      "featureHint": "bells, ears and fluffy tail",
+      "keywords": "GLM GLM Silver-bell wolf bells, ears and fluffy tail"
+    },
+    "ja": {
+      "name": "GLM ちゃん",
+      "studioTitle": "GLM ちゃん Studio",
+      "tagline": "銀鈴の狼娘",
+      "featureHint": "鈴と耳、ふさふさの尾",
+      "keywords": "GLM GLM ちゃん 銀鈴の狼娘 鈴と耳、ふさふさの尾"
+    },
+    "ko": {
+      "name": "GLM",
+      "studioTitle": "GLM Studio",
+      "tagline": "은방울 늑대",
+      "featureHint": "방울과 귀, 풍성한 꼬리",
+      "keywords": "GLM GLM 은방울 늑대 방울과 귀, 풍성한 꼬리"
+    }
+  }
+}

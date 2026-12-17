@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "id": "minimax",
+  "order": 103,
+  "accent": "#CA585E",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.125,
+      "offsetY": 6
+    },
+    "collarTop": 0.3003472222222222,
+    "lashBend": true,
+    "eyeGaze": {
+      "irisX": 6.4,
+      "irisUpY": 2.8,
+      "irisDownY": 3.9,
+      "pupilX": 6.4,
+      "pupilUpY": 2.8,
+      "pupilDownY": 3.9,
+      "highlightMainX": 6.8,
+      "highlightMainY": 3.4,
+      "highlightSubX": 6.2,
+      "highlightSubY": 3.1
+    }
+  },
+  "license": "Non-commercial · See LICENSE.md",
+  "expressions": [
+    {
+      "id": "signature",
+      "name": "Cheerful",
+      "nameZh": "元气",
+      "description": "眉眼舒展，开心地打招呼。",
+      "accent": "#CA585E",
+      "params": {
+        "ParamEyeLOpen": 0.96,
+        "ParamEyeROpen": 0.96,
+        "ParamBrowLAngle": 0.1,
+        "ParamBrowRAngle": 0.1,
+        "ParamBrowLY": 0.09,
+        "ParamBrowRY": 0.09,
+        "ParamMouthForm": 0.67,
+        "ParamCheek": 0.32,
+        "ParamMouthOpenY": 0.38,
+        "ParamEyeStarry": 0.27
+      }
+    },
+    {
+      "id": "listen",
+      "name": "Eyes closed",
+      "nameZh": "保持闭眼",
+      "accent": "#CA585E",
+      "description": "闭目静听，可检查侧脸和低头时的眼线。",
+      "params": {
+        "ParamEyeLOpen": 0,
+        "ParamEyeROpen": 0,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamBrowLY": -0.07,
+        "ParamBrowRY": -0.07,
+        "ParamMouthForm": 0.02,
+        "ParamCheek": 0.12
+      }
+    }
+  ],
+  "i18n": {
+    "zh-CN": {
+      "name": "MiniMax 娘",
+      "studioTitle": "MiniMax 娘 Studio",
+      "tagline": "珊瑚色护士",
+      "featureHint": "短发、护士帽与外套",
+      "keywords": "MiniMax MiniMax 娘 珊瑚色护士 短发、护士帽与外套"
+    },
+    "zh-TW": {
+      "name": "MiniMax 娘",
+      "studioTitle": "MiniMax 娘 Studio",
+      "tagline": "珊瑚色護士",
+      "featureHint": "短髮、護士帽與外套",
+      "keywords": "MiniMax MiniMax 娘 珊瑚色護士 短髮、護士帽與外套"
+    },
+    "en": {
+      "name": "MiniMax",
+      "studioTitle": "MiniMax Studio",
+      "tagline": "Coral nurse",
+      "featureHint": "short hair, nurse cap and coat",
+      "keywords": "MiniMax MiniMax Coral nurse short hair, nurse cap and coat"
+    },
+    "ja": {
+      "name": "MiniMax ちゃん",
+      "studioTitle": "MiniMax ちゃん Studio",
+      "tagline": "珊瑚色の看護師",
+      "featureHint": "ショートヘアと白衣",
+      "keywords": "MiniMax MiniMax ちゃん 珊瑚色の看護師 ショートヘアと白衣"
+    },
+    "ko": {
+      "name": "MiniMax",
+      "studioTitle": "MiniMax Studio",
+      "tagline": "산호빛 간호사",
+      "featureHint": "단발머리와 간호사 모자, 가운",
+      "keywords": "MiniMax MiniMax 산호빛 간호사 단발머리와 간호사 모자, 가운"
+    }
+  }
+}

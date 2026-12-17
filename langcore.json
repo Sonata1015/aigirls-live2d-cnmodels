@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "name": {
+    "zh-CN": "AI 娘 · 中国模型",
+    "en": "AI Girls · Chinese Models"
+  },
+  "description": "DeepSeek、GLM、Kimi、MiniMax、Qwen · 九向动态立绘",
+  "license": "Per character · See LICENSE.md",
+  "characters": [
+    {
+      "id": "deepseek",
+      "pack": "characters/deepseek/pack.json"
+    },
+    {
+      "id": "glm",
+      "pack": "characters/glm/pack.json"
+    },
+    {
+      "id": "kimi",
+      "pack": "characters/kimi/pack.json"
+    },
+    {
+      "id": "minimax",
+      "pack": "characters/minimax/pack.json"
+    },
+    {
+      "id": "qwen",
+      "pack": "characters/qwen/pack.json"
+    }
+  ],
+  "author": "Sonata1015"
+}
